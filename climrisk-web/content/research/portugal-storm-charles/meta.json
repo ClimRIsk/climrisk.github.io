@@ -1,0 +1,122 @@
+{
+  "slug": "portugal-storm-charles",
+  "tier": "case-study",
+  "kicker": "Physical Risk · Southern Europe",
+  "title": "The Record and the Bill: What Storms Charles and Kristin Say About Portugal's Weather Risk",
+  "detail": "Storm Charles set Portugal's all-time 24-hour rainfall record on Madeira in November and passed without severe damage; Storm Kristin set no rain record in January and cost about €6 billion, mostly through wind on forests and the grid, a hazard most climate-risk screens, ClimRisk's included, do not model.",
+  "status": "published",
+  "date": "2026-11-30",
+  "author": "Shrinivash D Kannan",
+  "cover": "/research/portugal-storm-charles/cover.png",
+  "sources": [
+    {
+      "title": "IPMA — Depressão Charles: novo recorde nacional de precipitação na Madeira (13 Nov 2026)",
+      "url": "https://www.ipma.pt/pt/media/noticias/news.detail.jsp?y=2026&f=Depressao_charles_recorde_precipitacao_madeira.html"
+    },
+    {
+      "title": "IPMA — Tempestade Charles, Madeira: relatório (provisional, 11 Nov 2026)",
+      "url": "https://www.ipma.pt/pt/media/noticias/documentos/2026/IPMA_Tempestade_Charles_Madeira_vr1.0.pdf"
+    },
+    {
+      "title": "DNoticias.pt — Recorde nacional com 502,7 litros/m² em 24 horas no Areeiro (13 Nov 2026)",
+      "url": "https://www.dnoticias.pt/2026/11/13/512808-recorde-nacional-com-5027-litrosm2-em-24-horas-no-areeiro/"
+    },
+    {
+      "title": "Diário de Notícias — IPMA regista recordes de chuva para novembro (18 Nov 2026)",
+      "url": "https://www.dn.pt/sociedade/ipma-regista-recordes-de-chuva-para-novembro"
+    },
+    {
+      "title": "Euronews — Storms Bruna and Charles bring record rain and winds to Portugal and Madeira (18 Nov 2026)",
+      "url": "https://www.euronews.com/2026/11/18/storms-bruna-and-charles-bring-record-rain-and-winds-to-portugal-and-madeira"
+    },
+    {
+      "title": "Al Jazeera / AP — Portugal cancels more than 300 flights, shuts schools due to Storm Charles (11 Nov 2026)",
+      "url": "https://www.aljazeera.com/news/2026/11/11/portugal-cancels-300-plus-flights-shuts-schools-ahead-of-storm-charles"
+    },
+    {
+      "title": "Xinhua — Storm Charles causes flooding, power outages in Portugal (11 Nov 2026)",
+      "url": "https://english.news.cn/20261111/bf76876158f4444197fc8b28150b01d8/c.html"
+    },
+    {
+      "title": "Ramos et al. — The Effects of Storm Kristin on the Built Environment in Portugal: Lessons to Improve Windstorm Resilience, Buildings 16(15):2971 (2026)",
+      "url": "https://www.mdpi.com/2075-5309/16/15/2971"
+    },
+    {
+      "title": "Ferreira, Oliveira, Lopes — Storm Kristin (2026): Cascading Multi-Hazard Impacts of Sequential Events, Sustainability 18(19):10089 (2026)",
+      "url": "https://www.mdpi.com/2071-1050/18/19/10089"
+    },
+    {
+      "title": "Executive Digest / Lusa — Seguradoras pagam 260 M€ de um total de 1.000 M€ de prejuízos cobertos, revela APS (26 Mar 2026)",
+      "url": "https://executivedigest.sapo.pt/mau-tempo-seguradoras-pagam-260-me-de-um-total-de-1-000-me-de-prejuizos-cobertos-aps/"
+    },
+    {
+      "title": "ECO — Kristin: danos indemnizáveis já ascendem a 1.086 milhões de euros (16 Apr 2026)",
+      "url": "https://eco.sapo.pt/2026/04/16/kristin-danos-indemnizaveis-ja-ascendem-aos-1-086-milhoes-de-euros/"
+    },
+    {
+      "title": "ECO — Kristin: seguradoras estão a pagar em média cinco milhões de euros por dia (1 May 2026)",
+      "url": "https://eco.sapo.pt/2026/05/01/kristin-seguradoras-estao-a-pagar-em-media-cinco-milhoes-de-euros-por-dia-em-indemnizacoes/"
+    },
+    {
+      "title": "Jornal Económico — Sinistros da Tempestade Kristin ultrapassam 125 mil regularizações em 90 dias, com 445 milhões pagos (30 Apr 2026)",
+      "url": "https://jornaleconomico.sapo.pt/noticias/sinistros-da-tempestade-kristin-ultrapassam-125-mil-regularizacoes-em-90-dias-com-445-milhoes-pagos/"
+    },
+    {
+      "title": "Wikipedia — 2010 Madeira floods and mudslides",
+      "url": "https://en.wikipedia.org/wiki/2010_Madeira_floods_and_mudslides"
+    },
+    {
+      "title": "IPCC AR6 WGI Summary for Policymakers (2021)",
+      "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/"
+    },
+    {
+      "title": "World Bank Carbon Pricing Dashboard (data release May 2026)",
+      "url": "https://carbonpricingdashboard.worldbank.org/"
+    },
+    {
+      "title": "NGFS Phase 5 scenarios (via IIASA)",
+      "url": "https://data.ece.iiasa.ac.at/ngfs/"
+    },
+    {
+      "title": "Copernicus Sentinel-2 L2A via Element 84 Earth Search (AWS Open Data)",
+      "url": "https://earth-search.aws.element84.com/v1"
+    }
+  ],
+  "images": [
+    {
+      "file": "infographic_key_figures.png",
+      "kind": "infographic",
+      "source": "Key figures with per-figure sources: IPMA 11 Nov 2026; Al Jazeera/AP 11 Nov 2026; Ramos et al., Buildings 2026; APS via Jornal Económico 30 Apr 2026"
+    },
+    {
+      "file": "chart_charles_rainfall.png",
+      "kind": "chart",
+      "source": "IPMA, Tempestade Charles – Madeira (provisional station data, 11 Nov 2026)"
+    },
+    {
+      "file": "s2_leiria_before.png",
+      "kind": "satellite",
+      "source": "Copernicus Sentinel-2 L2A S2A_29TNE_20251214_1_L2A, true colour, via AWS Earth Search"
+    },
+    {
+      "file": "s2_leiria_after.png",
+      "kind": "satellite",
+      "source": "Copernicus Sentinel-2 L2A S2B_29TNE_20260324_1_L2A, true colour, via AWS Earth Search"
+    },
+    {
+      "file": "chart_kristin_loss_vs_insured.png",
+      "kind": "chart",
+      "source": "Ramos et al., Buildings 16(15):2971 (2026); APS via Executive Digest/Lusa (26 Mar), ECO (16 Apr), Jornal Económico (30 Apr 2026)"
+    },
+    {
+      "file": "chart_engine_losses.png",
+      "kind": "chart",
+      "source": "ClimRisk engine runs 30 Nov 2026 (NGFS Phase 5; World Bank Carbon Pricing Dashboard May 2026; Climate TRACE v6)"
+    },
+    {
+      "file": "cover.png",
+      "kind": "satellite",
+      "source": "Crop of Copernicus Sentinel-2 L2A S2B_29TNE_20260324_1_L2A (Monte Real, Leiria district, 24 Mar 2026)"
+    }
+  ]
+}

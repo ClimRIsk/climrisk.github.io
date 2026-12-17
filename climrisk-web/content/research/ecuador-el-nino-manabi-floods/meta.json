@@ -1,0 +1,126 @@
+{
+  "slug": "ecuador-el-nino-manabi-floods",
+  "tier": "case-study",
+  "kicker": "Physical Risk · Latin America",
+  "title": "The Flood Everyone Forecast: Ecuador's El Niño Rains and the Risk Screens That Price Them at Zero",
+  "detail": "Ecuador put the whole country on El Niño red alert in August; by 12 December the rains had killed 60 people and affected 225,132, yet the global hazard layers behind most climate-risk screens, ClimRisk's included, show no cyclone, no coastal flood and no El Niño signal on its coast.",
+  "status": "published",
+  "date": "2026-12-14",
+  "author": "Shrinivash D Kannan",
+  "cover": "/research/ecuador-el-nino-manabi-floods/cover.png",
+  "sources": [
+    {
+      "title": "Teleamazonas — El Niño deja 60 fallecidos y 82 heridos en Ecuador, según la Secretaría de Riesgos (SNGR report, 12 Dec 2026)",
+      "url": "https://www.teleamazonas.com/actualidad/noticias/ecuador/fenomeno-nino-fallecidos-heridos-emergencias-ecuador-135730/"
+    },
+    {
+      "title": "Primicias — El Niño en Ecuador: aumentaron a 56 los fallecidos y el fenómeno aún no habría alcanzado su máxima intensidad, según la NOAA (10 Dec 2026)",
+      "url": "https://www.primicias.ec/sociedad/ecuador-fenomeno-elnino-fuertes-lluvias-manabi-esmeraldas-guayas-loja-10diciembre-139098/"
+    },
+    {
+      "title": "El Comercio — Emergencia en San Vicente, Manabí, deja tres fallecidos y desaparecidos (5 Dec 2026)",
+      "url": "https://www.elcomercio.com/actualidad/ecuador/inundaciones-deslaves-fallecidos-desaparecida-san-vicente-manabi/"
+    },
+    {
+      "title": "El Comercio — Lluvias en Manabí dejan 10 fallecidos y más de 24 000 personas afectadas por El Niño (Dec 2026)",
+      "url": "https://www.elcomercio.com/actualidad/ecuador/lluvias-manabi-10-fallecidos-personas-afectadas-el-nino/"
+    },
+    {
+      "title": "SNGR — SitRep No. 31, Lluvias Manabí, 29 Aug – 7 Dec 2026",
+      "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep_No_31_Lluvias_Manabi_29082026_al_07122026_21h43.pdf"
+    },
+    {
+      "title": "Reuters via Times of Earth — El Niño rains flood coastal Ecuador, causing deaths, heavy property losses (10–11 Dec 2026)",
+      "url": "https://www.timesofearth.com/2026/12/11/el-nino-rains-flood-coastal-ecuador-causing-deaths-heavy-property-losses/"
+    },
+    {
+      "title": "NOAA Climate Prediction Center — ENSO Diagnostic Discussion (10 Dec 2026)",
+      "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
+    },
+    {
+      "title": "Weatherboy — Strong-to-very strong El Niño likely to last into early 2027 (11 Dec 2026, on CPC 10 Dec discussion)",
+      "url": "https://weatherboy.com/strong-to-very-strong-el-nino-likely-to-last-into-early-2027/"
+    },
+    {
+      "title": "El Comercio — El Niño pone en riesgo 110 000 hectáreas de camarón ecuatoriano en un año de ventas récord (2026)",
+      "url": "https://www.elcomercio.com/actualidad/negocios/el-nino-riesgo-110-000-hectareas-camaron-ecuatoriano-ventas-record/"
+    },
+    {
+      "title": "El Diario — El camarón lidera exportaciones del 2025 en Ecuador y supera al petróleo (12 Feb 2026)",
+      "url": "https://www.eldiario.ec/lamarea/el-camaron-lidera-exportaciones-del-2025-en-ecuador-y-supera-al-petroleo-12022026/"
+    },
+    {
+      "title": "El Diario — Camarón ecuatoriano domina mercado global (22 Jan 2026; CNA farm area by province)",
+      "url": "https://www.eldiario.ec/ecuador/camaron-ecuatoriano-domina-mercado-global-8-mil-millones-en-exportaciones-en-2025-22012026/"
+    },
+    {
+      "title": "El Diario — La industria camaronera ecuatoriana multiplicó por diez sus exportaciones en 16 años (11 Mar 2026)",
+      "url": "https://www.eldiario.ec/centro/la-industria-camaronera-ecuatoriana-multiplico-por-diez-sus-exportaciones-en-16-anos-11032026/"
+    },
+    {
+      "title": "Primicias / Gestión — El verdadero riesgo de El Niño en Ecuador (ECLAC and CAF 1997–98 loss estimates)",
+      "url": "https://www.primicias.ec/revistagestion/analisis/verdadero-riesgo-nino-ecuador-lluvias-vulnerabilidad-infraestructura-127101/"
+    },
+    {
+      "title": "Primicias — El fenómeno de El Niño 2026-2027 se asemeja al evento más devastador para Ecuador (ERFEN)",
+      "url": "https://www.primicias.ec/sociedad/fenomeno-elnino-2026-ecuador-pronostico-similitudes-evento-catastrofico-impacto-moderado-lluvias-calentamiento-oceanico-130104/"
+    },
+    {
+      "title": "Expreso — El Niño 2026: las lecciones financieras que nos dejó 1998 (7 Oct 2026)",
+      "url": "https://www.expreso.ec/ecuador/nino-2026-lecciones-financieras-dejo-1998-298406.html"
+    },
+    {
+      "title": "IPCC AR6 WGI Chapter 4 — Future Global Climate (2021), as quoted in Cai et al., Nature Climate Change (2022)",
+      "url": "https://www.doi.org/10.1038/s41558-022-01282-z"
+    },
+    {
+      "title": "World Bank Carbon Pricing Dashboard (data release May 2026)",
+      "url": "https://carbonpricingdashboard.worldbank.org/"
+    },
+    {
+      "title": "NOAA NCEI IBTrACS v04r01",
+      "url": "https://www.ncei.noaa.gov/products/international-best-track-archive"
+    },
+    {
+      "title": "Copernicus Sentinel-2 L2A via AWS Earth Search; Sentinel-1 RTC via Microsoft Planetary Computer",
+      "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-rtc"
+    }
+  ],
+  "images": [
+    {
+      "file": "infographic_key_figures.png",
+      "kind": "infographic",
+      "source": "Key figures panel built from sourced numbers: SNGR report of 12 Dec 2026 (via Teleamazonas); CNA via El Comercio (2026); NOAA CPC 10 Dec 2026 via Primicias; Copernicus Sentinel-1 processed by ClimRisk"
+    },
+    {
+      "file": "chart_provinces.png",
+      "kind": "chart",
+      "source": "Secretaría Nacional de Gestión de Riesgos (SNGR) report of 12 Dec 2026, via Teleamazonas"
+    },
+    {
+      "file": "radar_la_segua.png",
+      "kind": "satellite",
+      "source": "Contains modified Copernicus Sentinel-1 data (2026), RTC via Microsoft Planetary Computer (S1C passes 23 Nov and 5 Dec 2026, descending); processed by ClimRisk"
+    },
+    {
+      "file": "s2_before.png",
+      "kind": "satellite",
+      "source": "Contains modified Copernicus Sentinel-2 data (2026), scene S2C_17MNV_20260602_0_L2A via AWS Earth Search; processed by ClimRisk"
+    },
+    {
+      "file": "s2_after.png",
+      "kind": "satellite",
+      "source": "Contains modified Copernicus Sentinel-2 data (2026), scene S2A_17MNV_20261211_0_L2A via AWS Earth Search; processed by ClimRisk"
+    },
+    {
+      "file": "chart_engine_losses.png",
+      "kind": "chart",
+      "source": "ClimRisk engine (Risk Analyst); NGFS Phase 5; Climate TRACE v6; IBTrACS v04r01; Deltares GFM v2021.06; river flood not assessed"
+    },
+    {
+      "file": "cover.png",
+      "kind": "satellite",
+      "source": "Crop of Sentinel-1 radar flood map of La Segua, Manabí, 5 Dec 2026 (contains modified Copernicus Sentinel-1 data, processed by ClimRisk)"
+    }
+  ]
+}

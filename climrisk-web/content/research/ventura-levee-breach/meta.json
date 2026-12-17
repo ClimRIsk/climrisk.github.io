@@ -1,0 +1,135 @@
+{
+  "slug": "ventura-levee-breach",
+  "tier": "case-study",
+  "kicker": "Physical Risk · United States",
+  "title": "The Map Was Right: What Ventura County's Broken Levee Says About Flood Defences in Risk Models",
+  "detail": "On 1 December a levee on Calleguas Creek failed at a flow the county's own guide warned about. ClimRisk's flood map showed the water, but a 1-in-500-year defence assumption erased it.",
+  "status": "published",
+  "date": "2026-12-10",
+  "author": "Shrinivash D Kannan",
+  "cover": "/research/ventura-levee-breach/cover.png",
+  "sources": [
+    {
+      "title": "NOAA/NWS National Water Prediction Service: Calleguas Creek at CSUCI (CLLC1), 5-minute observations (preliminary)",
+      "url": "https://water.noaa.gov/gauges/cllc1"
+    },
+    {
+      "title": "Ventura County Watershed Protection District: Flood Hazard Impact Report, site 380, Calleguas Creek",
+      "url": "https://hydrology.venturacounty.gov/fws/VCAHPS/hotspots/380/site380.html"
+    },
+    {
+      "title": "Flood Mitigation Plan for Ventura County, California (URS, March 2005)",
+      "url": "https://publicworks.venturacounty.gov/wp-content/uploads/2018/12/Flood-Mitigation-Plan.pdf"
+    },
+    {
+      "title": "NASA Earth Observatory: Major Storm Soaks Southern California (4 Dec 2026)",
+      "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/"
+    },
+    {
+      "title": "LA Times via Yahoo: 'Unprecedented' El Niño destruction approaches $1 billion in Ventura County (Dec 2026)",
+      "url": "https://www.yahoo.com/news/weather-news/articles/unprecedented-el-ni-o-destruction-110000230.html"
+    },
+    {
+      "title": "Pacific Coast Business Times: Ventura County Ag industry suffers at least $756M in storm damage (5 Dec 2026)",
+      "url": "https://www.pacbiztimes.com/2026/12/05/ventura-county-ag-industry-suffers-at-least-756m-in-storm-damage/"
+    },
+    {
+      "title": "KCLU: Agricultural losses in Ventura County from December 1 storm (7 Dec 2026)",
+      "url": "https://www.kclu.org/local-news/2026-12-07/agricultural-losses-in-ventura-county-from-december-1-storm-in-hundreds-of-millions-of-dollars"
+    },
+    {
+      "title": "Agri-Pulse: Ventura County farmers devastated after flooding (Dec 2026)",
+      "url": "https://agri-pulse.com/articles/25633-ventura-county-farmers-devastated-after-flooding"
+    },
+    {
+      "title": "Business Insurance: California, Mexico flood losses could reach hundreds of millions (4 Dec 2026, citing Aon and Marsh Re)",
+      "url": "https://www.businessinsurance.com/california-mexico-flood-losses-could-reach-hundreds-of-millions/"
+    },
+    {
+      "title": "AccuWeather: preliminary estimate of $8-12 billion in total damage and economic loss (3 Dec 2026)",
+      "url": "https://www.accuweather.com/en/press/accuweather-preliminary-estimate-8-12-billion-in-total-damage-and-economic-loss-from-record-setting-southern-california-storm/1968565"
+    },
+    {
+      "title": "Insurance Business: Southern California floods strike mostly uninsured market (7 Dec 2026, citing Marsh Re and KatRisk)",
+      "url": "https://www.insurancebusinessmag.com/us/news/catastrophe/southern-california-floods-strike-mostly-uninsured-market-600078.aspx"
+    },
+    {
+      "title": "State of California: Governor proclaims state of emergency in Los Angeles and Ventura counties (2 Dec 2026)",
+      "url": "https://www.news.caloes.ca.gov/governor-newsom-proclaims-state-of-emergency-to-support-recovery-in-los-angeles-and-ventura-counties-as-more-storms-approach/"
+    },
+    {
+      "title": "MyNewsLA: Severe Flooding Prompts Freeway Closure in Long Beach (2 Dec 2026)",
+      "url": "https://mynewsla.com/weather/2026/12/02/severe-flooding-prompts-freeway-closure-in-long-beach-2/"
+    },
+    {
+      "title": "ABC7 Los Angeles: live updates, 710 Freeway reopens (3 Dec 2026)",
+      "url": "https://abc7.com/live-updates/live-updates-powerful-storm-expected-hit-socal-evacuation-warning-issued-la-burn-areas/20101082/"
+    },
+    {
+      "title": "Scussolini et al. (2016): FLOPROS, an evolving global database of flood protection standards, NHESS 16, 1049",
+      "url": "https://nhess.copernicus.org/articles/16/1049/2016/"
+    },
+    {
+      "title": "Los Angeles County Flood Control District: Reach 25, Lower LA River, 133-year design (2015)",
+      "url": "https://ladpw.org/lacfcd/WDR/files/WG/062415/WDR_WGM4_Presentation_WRD.pdf"
+    },
+    {
+      "title": "CARB: November 2026 joint auction, summary results report",
+      "url": "https://ww2.arb.ca.gov/sites/default/files/2026-11/nc-nov_2026_summary_results_report.pdf"
+    },
+    {
+      "title": "World Bank Carbon Pricing Dashboard (data release May 2026)",
+      "url": "https://carbonpricingdashboard.worldbank.org/"
+    },
+    {
+      "title": "IPCC AR6 WGI: Summary for Policymakers (2021)",
+      "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/"
+    },
+    {
+      "title": "Copernicus Sentinel-2 L2A via AWS Earth Search",
+      "url": "https://earth-search.aws.element84.com/v1"
+    }
+  ],
+  "images": [
+    {
+      "file": "infographic_key_figures.png",
+      "kind": "infographic",
+      "source": "NASA Earth Observatory/NWS; NOAA gauge CLLC1 (preliminary); Ventura County; LA Times; Marsh Re via Business Insurance; FLOPROS v1"
+    },
+    {
+      "file": "chart_hydrograph.png",
+      "kind": "chart",
+      "source": "NOAA/NWS gauge CLLC1 5-minute data (preliminary); Ventura County Flood Hazard Impact Report, site 380"
+    },
+    {
+      "file": "s2_before.png",
+      "kind": "satellite",
+      "source": "Contains modified Copernicus Sentinel-2 data (2026), scene S2C_11SLT_20261126_0_L2A via AWS Earth Search; processed by ClimRisk"
+    },
+    {
+      "file": "s2_after.png",
+      "kind": "satellite",
+      "source": "Contains modified Copernicus Sentinel-2 data (2026), scene S2C_11SLT_20261206_0_L2A via AWS Earth Search; processed by ClimRisk"
+    },
+    {
+      "file": "chart_undefended_depth.png",
+      "kind": "chart",
+      "source": "ClimRisk engine; JRC CEMS-GloFAS v2.1.2 (undefended); Climate TRACE v6 / EPA GHGRP 2023"
+    },
+    {
+      "file": "chart_defence_sensitivity.png",
+      "kind": "chart",
+      "source": "ClimRisk engine, 3,000 draws, 7% discount rate; JRC river maps v2.1.2; JRC depth-damage curves; FLOPROS v1"
+    },
+    {
+      "file": "chart_engine_ngfs.png",
+      "kind": "chart",
+      "source": "ClimRisk engine; NGFS Phase 5; JRC v2.1.2; World Bank Carbon Pricing Dashboard (May 2026); Climate TRACE v6"
+    },
+    {
+      "file": "cover.png",
+      "kind": "satellite",
+      "source": "Crop of Sentinel-2 scene S2C_11SLT_20261206_0_L2A (contains modified Copernicus Sentinel-2 data 2026)"
+    }
+  ]
+}

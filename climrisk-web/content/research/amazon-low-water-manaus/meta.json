@@ -1,0 +1,134 @@
+{
+  "slug": "amazon-low-water-manaus",
+  "tier": "case-study",
+  "kicker": "Physical Risk · South America",
+  "title": "The Gauge Is the Invoice: What the Amazon's 2026 Low-Water Season Says About Drought Risk",
+  "detail": "The Rio Negro at Manaus has fallen 12.7 metres since June and has not yet turned; shipping lines priced the drought into every container months ago, while flood-and-cyclone risk screens, ClimRisk's included, score the city at zero.",
+  "status": "published",
+  "date": "2026-12-03",
+  "author": "Shrinivash D Kannan",
+  "cover": "/research/amazon-low-water-manaus/cover.png",
+  "sources": [
+    {
+      "title": "ANA (Agência Nacional de Águas) telemetry web service, station 14990000 Rio Negro at Manaus, 15-minute levels (provisional), accessed 3 Dec 2026",
+      "url": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx"
+    },
+    {
+      "title": "ANA HidroWeb consolidated series, station 14990000 (Manaus), 1902–2014",
+      "url": "https://www.snirh.gov.br/hidroweb/"
+    },
+    {
+      "title": "18horas — Medição do Porto de Manaus aponta atraso no início da cheia do Rio Negro em 2026 (17 Nov 2026)",
+      "url": "https://18horas.com.br/amazonas/medicao-do-porto-de-manaus-aponta-atraso-no-inicio-da-cheia-do-rio-negro-em-2026-em-relacao-aos-ultimos-tres-anos/"
+    },
+    {
+      "title": "A Crítica — Rio Negro atinge 15,86 metros em Manaus e estiagem se prolonga na Bacia Amazônica (SGB 47º Boletim, 26 Nov 2026)",
+      "url": "https://www.acritica.com/amazonia/rio-negro-atinge-1586-metros-em-manaus-e-estiagem-se-prolonga-na-bacia-amazonica/"
+    },
+    {
+      "title": "Agência Brasil / Radioagência Nacional — El Niño atrasa chuvas na Amazônia e estiagem afeta rios da região (20 Nov 2026)",
+      "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/meio-ambiente/audio/2026-11/el-nino-atrasa-chuvas-na-amazonia-e-estiagem-afeta-rios-da-regiao"
+    },
+    {
+      "title": "Governo do Amazonas bulletin via Portal Marcos Santos — Estiagem afeta 165.008 famílias e 50 municípios em emergência (13 Nov 2026)",
+      "url": "https://www.portalmarcossantos.com.br/2026/11/13/estiagem-no-amazonas-afeta-165-008-familias-e-50-municipios-estao-em-situacao-de-emergencia/"
+    },
+    {
+      "title": "Nature World News — El Niño drought leaves Amazon villages stranded as rivers in Roraima fall to critical lows (citing ANA, 26 Nov 2026)",
+      "url": "https://www.natureworldnews.com/articles/74082/20261126/el-nino-drought-leaves-amazon-villages-stranded-rivers-brazils-roraima-fall-critical-lows.htm"
+    },
+    {
+      "title": "Maersk — Low Water Surcharge for Manaus 2026 (31 Jul 2026)",
+      "url": "https://www.maersk.com/news/articles/2026/07/31/low-water-surcharge-manaus-2026"
+    },
+    {
+      "title": "Maersk — Low Water Surcharge (LWC) Manaus 2026, Update #3 (25 Aug 2026)",
+      "url": "https://www.maersk.com/news/articles/2026/08/25/low-water-surcharge-lwc-manaus-2026-update-3"
+    },
+    {
+      "title": "ShipUniverse — Amazon drought turns Manaus containers into a low-water cost shock (24 Aug 2026)",
+      "url": "https://www.shipuniverse.com/news/amazon-drought-turns-manaus-containers-into-a-low-water-cost-shock-with-container-surcharges-up-to-1900/"
+    },
+    {
+      "title": "DatamarNews — River navigation in Northern Brazil expected to return to normal (ANTAQ, 28 Oct 2026)",
+      "url": "https://datamarnews.com/noticias/river-navigation-northern-brazil-normalization/"
+    },
+    {
+      "title": "Grupo Atem — Desafios da estiagem 2023 e 2024, MME workshop on extreme climate events and fuel supply (Dec 2024)",
+      "url": "https://www.gov.br/mme/pt-br/assuntos/secretarias/petroleo-gas-natural-e-biocombustiveis/eventos/serie-de-workshops-proximos-passos-combustivel-do-futuro-e-novas-politicas-do-setor-de-oleo-e-gas/workshop-eventos-climaticos-extremos-e-abastecimento-de-combustiveis/02-grupo-atem-estiagem-2024.pdf"
+    },
+    {
+      "title": "Suframa — PIM quebra recorde histórico com faturamento de R$ 227,6 bilhões em 2025 (30 Jan 2026)",
+      "url": "https://www.gov.br/suframa/pt-br/assuntos/noticias/pim-quebra-recorde-historico-com-faturamento-de-r-227-6-bilhoes-em-2025"
+    },
+    {
+      "title": "Agência Gov / Suframa — Polo Industrial de Manaus fatura R$ 165,12 bilhões até agosto (14 Oct 2026)",
+      "url": "https://agenciagov.ebc.com.br/noticias/202610/pim-fatura-r-165-12-bilhoes-ate-agosto"
+    },
+    {
+      "title": "NOAA Climate Prediction Center — ENSO Diagnostic Discussion (12 Nov 2026)",
+      "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
+    },
+    {
+      "title": "World Weather Attribution — Climate change, not El Niño, main driver of exceptional drought in highly vulnerable Amazon River Basin (Jan 2024)",
+      "url": "https://www.worldweatherattribution.org/?p=2470"
+    },
+    {
+      "title": "IPCC AR6 WGI Regional Fact Sheet — Central and South America (2021)",
+      "url": "https://www.ipcc.ch/report/ar6/wg1/downloads/factsheets/IPCC_AR6_WGI_Regional_Fact_Sheet_Central_and_South_America.pdf"
+    },
+    {
+      "title": "World Bank Carbon Pricing Dashboard (data release May 2026)",
+      "url": "https://carbonpricingdashboard.worldbank.org/"
+    },
+    {
+      "title": "NGFS Phase 5 scenarios (via IIASA)",
+      "url": "https://data.ece.iiasa.ac.at/ngfs/"
+    },
+    {
+      "title": "Climate TRACE v6 asset data (via ClimRisk asset register)",
+      "url": "https://climatetrace.org/"
+    },
+    {
+      "title": "Copernicus Sentinel-2 L2A via Element 84 Earth Search (AWS Open Data)",
+      "url": "https://earth-search.aws.element84.com/v1"
+    }
+  ],
+  "images": [
+    {
+      "file": "infographic_key_figures.png",
+      "kind": "infographic",
+      "source": "Key figures with per-figure sources: ANA telemetry (station 14990000, provisional); Governo do Amazonas bulletin 13 Nov 2026; Maersk 31 Jul 2026; Suframa 30 Jan 2026; ClimRisk engine runs 3 Dec 2026"
+    },
+    {
+      "file": "chart_hydrograph.png",
+      "kind": "chart",
+      "source": "ANA telemetry web service, station 14990000 (Manaus), daily means of 15-minute readings, Jul–Dec 2023–2026, provisional, accessed 3 Dec 2026"
+    },
+    {
+      "file": "s2_manaus_highwater_20260725.png",
+      "kind": "satellite",
+      "source": "Copernicus Sentinel-2 L2A S2C_20MRB_20260725_0_L2A, true colour, via AWS Earth Search"
+    },
+    {
+      "file": "s2_manaus_lowwater_20261117.png",
+      "kind": "satellite",
+      "source": "Copernicus Sentinel-2 L2A S2B_20MRB_20261117_0_L2A, true colour, via AWS Earth Search"
+    },
+    {
+      "file": "chart_annual_minima.png",
+      "kind": "chart",
+      "source": "ANA HidroWeb consolidated series station 14990000 (1903–2013) and ANA telemetry (2014–2026, provisional; Sep–Dec for 2014–22), accessed 3 Dec 2026"
+    },
+    {
+      "file": "chart_engine_scenarios.png",
+      "kind": "chart",
+      "source": "ClimRisk engine runs, 3 Dec 2026 (NGFS Phase 5, World Bank Carbon Pricing Dashboard May 2026, Climate TRACE v6 asset register)"
+    },
+    {
+      "file": "cover.png",
+      "kind": "satellite",
+      "source": "Crop of Copernicus Sentinel-2 L2A S2B_20MRB_20261117_0_L2A (Manaus, 17 Nov 2026)"
+    }
+  ]
+}
